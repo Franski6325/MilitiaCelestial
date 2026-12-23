@@ -4,7 +4,7 @@
     <!-- Sigma title: Synthetic PowerShell Image | Sigma id: 11111111-1111-4111-8111-111111111111 | Author: MilitiaCelestial Test Suite | Date: 2026-01-01 | References: https://example.invalid/militiacelestial-tests | False positives: Administrator troubleshooting | Converted with MilitiaCelestial from SigmaHQ (DRL 1.1) -->
     <info type="comment">Sigma title: Synthetic PowerShell Image | Sigma id: 11111111-1111-4111-8111-111111111111 | Author: MilitiaCelestial Test Suite | Date: 2026-01-01 | References: https://example.invalid/militiacelestial-tests | False positives: Administrator troubleshooting | Converted with MilitiaCelestial from SigmaHQ (DRL 1.1)</info>
     <if_group>sysmon_event1</if_group>
-    <field name="win.eventdata.image" type="pcre2">(?i).*powershell.*</field>
+    <field name="win.eventdata.image" type="pcre2">(?i)^.*powershell.*$</field>
     <options>no_full_log</options>
     <description>Synthetic PowerShell Image</description>
     <mitre>

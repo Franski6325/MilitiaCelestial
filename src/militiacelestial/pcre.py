@@ -26,8 +26,7 @@ def sigma_string_to_pcre2(value: SigmaString, *, case_insensitive: bool | None =
         wildcard_single=".",
         add_escaped=_METACHAR_ESCAPE,
     )
-    if not value.contains_special():
-        body = f"^{body}$"
+    body = f"^{body}$"
     return _maybe_ci(body, case_insensitive)
 
 

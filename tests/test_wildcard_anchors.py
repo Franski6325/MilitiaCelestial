@@ -1,6 +1,7 @@
 ﻿import re
 
 from sigma.types import SigmaString
+
 from militiacelestial.pcre import sigma_string_to_pcre2
 
 

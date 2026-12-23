@@ -4,7 +4,7 @@
     <!-- Sigma title: Synthetic Process Create | Sigma id: 11111111-1111-4111-8111-aaaaaaaaaaa1 | Author: MilitiaCelestial Test Suite | Date: 2026-01-01 | References: - | False positives: - | Converted with MilitiaCelestial from SigmaHQ (DRL 1.1) -->
     <info type="comment">Sigma title: Synthetic Process Create | Sigma id: 11111111-1111-4111-8111-aaaaaaaaaaa1 | Author: MilitiaCelestial Test Suite | Date: 2026-01-01 | References: - | False positives: - | Converted with MilitiaCelestial from SigmaHQ (DRL 1.1)</info>
     <if_group>sysmon_event1</if_group>
-    <field name="win.eventdata.image" type="pcre2">(?i).*\\cmd\.exe</field>
+    <field name="win.eventdata.image" type="pcre2">(?i)^.*\\cmd\.exe$</field>
     <options>no_full_log</options>
     <description>Synthetic Process Create</description>
     <group>sigma,windows,sysmon,sigma_experimental,</group>
